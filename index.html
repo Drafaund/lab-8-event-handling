@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Handling Demo</title>
+    <!-- Subtask 2.3: Link CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>JavaScript Event Handling Demo</h1>
+        <p>Interaksi dengan elemen di bawah ini untuk melihat event bekerja.</p>
+      </header>
+
+      <!-- Section 1: Click Event -->
+      <section class="card">
+        <h2>1. Click Event</h2>
+        <p>Klik tombol di bawah untuk menambah counter.</p>
+        <button id="btn-click">Klik Saya!</button>
+        <div id="output-click" class="output-box">Counter: 0</div>
+      </section>
+
+      <!-- Section 2: Input & Change Events -->
+      <section class="card">
+        <h2>2. Input & Change Events</h2>
+
+        <div class="form-group">
+          <label for="input-text">Ketik sesuatu (Input Event):</label>
+          <input type="text" id="input-text" placeholder="Mulai mengetik..." />
+          <div id="output-input" class="output-box">
+            Hasil ketikan akan muncul di sini...
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="select-color">Pilih Warna (Change Event):</label>
+          <select id="select-color">
+            <option value="white">Putih</option>
+            <option value="#ffcccc">Merah Muda</option>
+            <option value="#ccffcc">Hijau Muda</option>
+            <option value="#ccccff">Biru Muda</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Section 3: Submit Event -->
+      <section class="card">
+        <h2>3. Submit Event</h2>
+        <form id="demo-form">
+          <div class="form-group">
+            <label for="username">Nama Pengguna:</label>
+            <input type="text" id="username" required />
+          </div>
+          <button type="submit">Kirim Form</button>
+        </form>
+        <div
+          id="output-submit"
+          class="output-box success-msg"
+          style="display: none"
+        ></div>
+      </section>
+
+      <!-- Section 4: Keyup Event -->
+      <section class="card">
+        <h2>4. Keyup Event</h2>
+        <p>Tekan tombol apa saja pada keyboard.</p>
+        <input
+          type="text"
+          id="input-key"
+          placeholder="Fokus di sini dan tekan tombol..."
+        />
+        <div id="output-key" class="output-box">Key terakhir: -</div>
+      </section>
+
+      <!-- Section 5: Mouseover & Mouseout -->
+      <section class="card">
+        <h2>5. Mouseover & Mouseout</h2>
+        <div id="mouse-area" class="interactive-box">
+          Arahkan mouse ke kotak ini!
+        </div>
+        <div id="output-mouse" class="output-box">
+          Status: Menunggu interaksi...
+        </div>
+      </section>
+
+      <!-- Section 6: Focus & Blur -->
+      <section class="card">
+        <h2>6. Focus & Blur</h2>
+        <p>
+          Klik input di bawah untuk melihat efek highlight (Focus) dan saat
+          keluar (Blur).
+        </p>
+        <input
+          type="text"
+          id="input-focus"
+          class="focus-input"
+          placeholder="Klik saya..."
+        />
+        <div id="output-focus" class="output-box">Status: Tidak aktif</div>
+      </section>
+    </div>
+
+    <!-- Subtask 2.3: Link JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
